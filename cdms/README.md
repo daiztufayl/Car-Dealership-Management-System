@@ -46,12 +46,7 @@ sudo scripts/backup.sh                   # encrypted backup
 sudo scripts/restore.sh /var/backups/cdms/<file>.sql.gz.enc
 ```
 
-`security_test.sh` adds one cancelled sale and some audit log entries, so take your screenshots before running it.
-
-## Report screenshots
-
-`sudo bash /var/www/cdms/tests/evidence.sh 5.4` prints the terminal output for Figure 5.4. Figures available:
-2.3, 2.6, 5.1, 5.2, 5.4, 5.5 and 5.7. For Figure 5.8 use `security_test.sh`. The other figures are browser screenshots.
+`security_test.sh` adds one cancelled sale and some audit log entries each time it runs.
 
 ## Files
 
@@ -66,7 +61,6 @@ sudo scripts/restore.sh /var/backups/cdms/<file>.sql.gz.enc
 | `deploy/` | Installer, Apache, MySQL and firewall settings |
 | `scripts/` | Backup, restore, first accounts |
 | `tests/` | Security tests |
-| `docs/` | Diagrams and full-size screenshots |
 
 ## Where the secrets are
 
