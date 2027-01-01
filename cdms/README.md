@@ -10,8 +10,8 @@ XAMPP will not work: it ships MariaDB, which has no MySQL keyring plugin, roles 
 
 ```bash
 sudo apt update && sudo apt install -y git
-git clone <your repository URL> cdms
-cd cdms
+git clone https://github.com/daiztufayl/Car-Dealership-Management-System
+cd Car-Dealership-Management-System/cdms
 sudo bash deploy/setup.sh
 ```
 
